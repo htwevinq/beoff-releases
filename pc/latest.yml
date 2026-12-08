@@ -1,8 +1,8 @@
-version: 0.5.7
+version: 0.5.8
 files:
-  - url: https://github.com/htwevinq/beoff-releases/releases/download/v0.5.7-beta-pc/beoff-setup-0.5.7-beta-pc.exe
-    sha512: OUv4Y3b0NNNd5ysEx2HYy5PzOpH4ypQHKI21uLfNSd7JPx25ygfwy0WCNuaaM/y9s/OTZXUa4pcmw2e7LLmJOw==
-    size: 103719057
-path: https://github.com/htwevinq/beoff-releases/releases/download/v0.5.7-beta-pc/beoff-setup-0.5.7-beta-pc.exe
-sha512: OUv4Y3b0NNNd5ysEx2HYy5PzOpH4ypQHKI21uLfNSd7JPx25ygfwy0WCNuaaM/y9s/OTZXUa4pcmw2e7LLmJOw==
-releaseDate: '2026-11-17T04:33:43.591Z'
+  - url: https://github.com/htwevinq/beoff-releases/releases/download/v0.5.8-beta-pc/beoff-setup-0.5.8-beta-pc.exe
+    sha512: M9Jyx6TpslZXcFn9m+f2lvJubzuHe23meY9nFJnIw2XTVXHKSzM3GHHL1LyC4Umlp6pssDnwtS1FLhIagfgSRg==
+    size: 103721612
+path: https://github.com/htwevinq/beoff-releases/releases/download/v0.5.8-beta-pc/beoff-setup-0.5.8-beta-pc.exe
+sha512: M9Jyx6TpslZXcFn9m+f2lvJubzuHe23meY9nFJnIw2XTVXHKSzM3GHHL1LyC4Umlp6pssDnwtS1FLhIagfgSRg==
+releaseDate: '2026-12-08T23:30:04.619Z'
